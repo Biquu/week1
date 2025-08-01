@@ -56,14 +56,14 @@ def check_gnupg():
 
 def launch_application():
     """Launch the main application."""
-    main_script = Path(__file__).parent / "main.py"
+    main_script = Path(__file__).parent / "unified_app.py"
     
     if not main_script.exists():
-        print("Error: main.py not found!")
+        print("Error: unified_app.py not found!")
         return False
     
     try:
-        print("Launching File Processing & PGP Tool...")
+        print("Launching Unified File Processing & PGP Tool...")
         subprocess.run([sys.executable, str(main_script)])
         return True
     except Exception as e:
